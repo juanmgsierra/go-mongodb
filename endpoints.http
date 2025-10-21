@@ -1,0 +1,29 @@
+@hostName = http://localhost:8000/api/v1/employee
+
+GET {{hostName}}/68f5bf5a1f43f05921e8c50e
+
+### get all
+GET {{hostName}}/all
+
+### create
+POST {{hostName}}/create
+
+{
+  "departmentId": 5,
+  "name": "Ramon",
+  "age": 28,
+  "position": "Frontend Developer"
+}
+
+### update
+PUT {{hostName}}/update/68f5bf5a1f43f05921e8c50e
+
+{
+  "departmentId": 5,
+  "name": "Ramon Garcia",
+  "age": 29,
+  "position": "Unemployed"
+}
+
+### delete
+DELETE {{hostName}}/delete/68f5bd81da024ef5ed0e98d5
